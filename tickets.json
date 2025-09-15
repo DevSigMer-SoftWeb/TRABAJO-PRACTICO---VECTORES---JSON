@@ -1,0 +1,7 @@
+[
+    { "evento": "Concierto Rock", "tipo": "VIP", "vendido": true },
+    { "evento": "Concierto Rock", "tipo": "General", "vendido": false },
+    { "evento": "Obra de Teatro", "tipo": "General", "vendido": true },
+    { "evento": "Concierto Rock", "tipo": "VIP", "vendido": false },
+    { "evento": "Obra de Teatro", "tipo": "VIP", "vendido": true }
+]

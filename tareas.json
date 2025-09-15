@@ -1,0 +1,6 @@
+[
+    {"id": 1,"descripcion": "Diseñar la base de datos","prioridad": "Alta","completada": true},
+    {"id": 2,"descripcion": "Desarrollar la API","prioridad": "Alta","completada": false},
+    {"id": 3,"descripcion": "Crear los mockups","prioridad": "Media","completada": true},
+    {"id": 4,"descripcion": "Desplegar en servidor","prioridad": "Alta","completada": false}
+]

@@ -1,0 +1,6 @@
+[
+    { "id": 1, "usuario": "userA", "contenido": "Mi primer post!", "likes": 150 },
+    { "id": 2, "usuario": "userB", "contenido": "Qué día tan soleado.", "likes": 80 },
+    { "id": 3, "usuario": "userA", "contenido": "Aprendiendo JavaScript.", "likes": 230 },
+    { "id": 4, "usuario": "userC", "contenido": "Foto del atardecer.", "likes": 195 }
+]

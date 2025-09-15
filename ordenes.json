@@ -1,0 +1,8 @@
+[
+    { "clienteId": "c1", "producto": "Laptop", "total": 1200 },
+    { "clienteId": "c2", "producto": "Teclado", "total": 100 },
+    { "clienteId": "c1", "producto": "Monitor", "total": 300 },
+    { "clienteId": "c3", "producto": "Mouse", "total": 25 },
+    { "clienteId": "c2", "producto": "Webcam", "total": 50 },
+    { "clienteId": "c1", "producto": "Silla", "total": 150 }
+]

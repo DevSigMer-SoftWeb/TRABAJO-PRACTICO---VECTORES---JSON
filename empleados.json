@@ -1,0 +1,6 @@
+[
+    { "id": "emp-001", "nombre": "Carlos", "departamento": "Ventas", "salario": 50000 },
+    { "id": "emp-002", "nombre": "Laura", "departamento": "Marketing", "salario": 55000 },
+    { "id": "emp-003", "nombre": "Pedro", "departamento": "Tecnología", "salario": 70000 },
+    { "id": "emp-004", "nombre": "Isabel", "departamento": "Ventas", "salario": 52000 }
+]
